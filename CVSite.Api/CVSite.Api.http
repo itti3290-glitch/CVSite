@@ -1,0 +1,13 @@
+@CVSite.Api_HostAddress = http://localhost:5069
+
+### My portfolio (repositories + languages, last commit, stars, PRs, site)
+GET {{CVSite.Api_HostAddress}}/api/github/portfolio
+Accept: application/json
+
+### Search public repositories by name, language and user (all optional)
+GET {{CVSite.Api_HostAddress}}/api/github/search?name=todo&language=C%23
+Accept: application/json
+
+### Search by user only
+GET {{CVSite.Api_HostAddress}}/api/github/search?userName=octocat
+Accept: application/json

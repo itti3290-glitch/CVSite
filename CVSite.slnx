@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CVSite.Api/CVSite.Api.csproj" />
+  <Project Path="CVSite.Service/CVSite.Service.csproj" />
+</Solution>
